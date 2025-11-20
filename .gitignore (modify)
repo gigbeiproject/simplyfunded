@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+*.log
+*.lock
+*.tsbuildinfo
+*.js
+*.jsx
+*.ts
+*.tsx
+*.map
+jest.config.js
+mocha.opts
+test-results/
